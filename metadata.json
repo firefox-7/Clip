@@ -1,0 +1,6 @@
+{
+  "name": "चीकू और पर्यावरण रक्षक",
+  "description": "पर्यावरण संरक्षण और चीकू फल व पेड़ के बारे में बच्चों के लिए एक रंगीन और इंटरैक्टिव शिक्षा ऐप।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
